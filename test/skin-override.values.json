@@ -1,0 +1,10 @@
+{
+  "files": [
+    "style.css"
+  ],
+  "alsoH1": [
+    ".guide-title",
+    ".quick-title"
+  ],
+  "before": "使い方の 2 ページの .guide-title と quick/ の .quick-title を --fs-l（20px）にしていた"
+}
