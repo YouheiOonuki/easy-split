@@ -84,7 +84,7 @@
       <div id="billTabs" class="bill-tabs"></div>
       <div id="billNameRow" class="bill-name-row hidden">
         <input type="text" id="billName" class="participant-name" aria-label="会計の名前" placeholder="会計の名前">
-        <button id="removeBill" class="btn-remove" aria-label="この会計を消す">✕</button>
+        <button id="removeBill" class="btn-remove" aria-label="この会計を削除">✕</button>
       </div>
       <div class="amount-input-group">
         <input type="number" id="totalAmount" inputmode="numeric" placeholder="合計金額を入力" min="0" step="100" aria-label="合計金額">
@@ -165,7 +165,7 @@
       </details>
     </div>
 
-    <button id="resetBtn" class="btn btn-link">入力を消す</button>
+    <button id="resetBtn" class="btn btn-link">入力をクリア</button>
 
     <!-- 履歴とファイルへの書き出し -->
     <details class="card opt" id="opt-history">
@@ -178,10 +178,10 @@
         </label>
       </div>
       <div id="historyList"></div>
-      <button id="clearHistory" class="btn btn-secondary hidden">履歴を消す</button>
+      <button id="clearHistory" class="btn btn-secondary hidden">履歴を削除</button>
       <button id="backupExport" class="btn btn-secondary">ファイルに書き出す</button>
       <button id="backupImport" class="btn btn-secondary">ファイルから読み込む</button>
-      <button type="button" class="btn btn-secondary" data-reset-storage="easysplit_">保存した内容をすべて消す（初期状態に戻す）</button>
+      <button type="button" class="btn btn-secondary" data-reset-storage="easysplit_">保存したデータをすべて削除（初期状態に戻す）</button>
       <input type="file" id="backupFile" accept=".json,application/json" hidden>
       <p id="backupMsg" class="field-hint" aria-live="polite"></p>
     </details>
