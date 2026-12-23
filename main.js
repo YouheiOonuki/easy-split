@@ -234,7 +234,7 @@
     try { return decodeShare(m[1]); } catch { return null; }
   }
 
-  // 旅のしおり（tabi-shiori）の「傾斜割り勘で開く」から来たか。
+  // 旅のしおり（tabi-shiori）の「割り勘（多め・少なめ）で開く」から来たか。
   // しおりは同じサイトから #s= 付きで開くので、同一オリジンの参照元のパスで見分ける
   function cameFromShiori() {
     try {
@@ -274,7 +274,7 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
       sharedNotice.append(document.createElement('br'), btn,
-        noticeLine('傾斜・幹事0円・2次会の合算ができます。登録なし。'),
+        noticeLine('多め・少なめ・幹事0円・2次会の合算ができます。登録なし。'),
         fromShiori
           ? noticeLine('', '../tabi-shiori/', 'しおりに戻る')
           : noticeLine('旅行なら → ', '../tabi-shiori/', '旅のしおりも作れます'));
